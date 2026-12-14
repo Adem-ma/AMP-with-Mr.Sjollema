@@ -6,4 +6,4 @@ Les1:
 -
 [Drag Script](https://github.com/Adem-ma/AMP-with-Mr.Sjollema/blob/main/AMP%20UNITY%20PROJ/Assets/Assets/3VECTORS%20TRIANGLE/drag.cs)
 -
-![Triangle GIF](./RM_Media/Gifs/Triangla.gif)
+![Triangle GIF](./RM_Media/Gifs/triangla.gif)
