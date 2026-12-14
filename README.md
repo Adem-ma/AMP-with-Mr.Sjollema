@@ -2,8 +2,8 @@
 
 Les1:
 
-[Triangle Mesh Script](https://github.com/Adem-ma/y2.2-programmington-les/blob/main/Prog%20UP/Assets/Scripts/PROG_Les1.cs)
+[Triangle Mesh Script](https://github.com/Adem-ma/AMP-with-Mr.Sjollema/blob/main/AMP%20UNITY%20PROJ/Assets/Assets/3VECTORS%20TRIANGLE/triangle.cs)
 -
-[Drag Script](https://github.com/Adem-ma/y2.2-programmington-les/blob/main/Prog%20UP/Assets/Scripts/PROG_Les1.cs)
+[Drag Script](https://github.com/Adem-ma/AMP-with-Mr.Sjollema/blob/main/AMP%20UNITY%20PROJ/Assets/Assets/3VECTORS%20TRIANGLE/drag.cs)
 -
-![tower demo](./RM_Media/Gifs/Triangla.gif)
+![Triangle GIF](./RM_Media/Gifs/Triangla.gif)
